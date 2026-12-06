@@ -86,7 +86,7 @@ select+select{margin-left:0}
     <div class="hero">
       <h1>Domain renewal price India: .in and .com</h1>
       <p class="lede">Cheap first year, costly renewal? Registrars advertise the first-year price. We show what you’ll pay when the domain renews, so you can pick the one that’s cheapest over three years.</p>
-      <a class="cta" id="heroCta" href="#" target="_blank" rel="noopener sponsored">See the GoDaddy deal</a>
+      <a class="cta" id="heroCta" href="#list">Compare .in and .com deals</a>
       <a class="cta wa" id="waBtn" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
       <button class="cta wa" id="shBtn" type="button">Share</button>
       <div class="stats">
@@ -193,7 +193,7 @@ try{
   $("stamp").textContent = new Date(LAST_CHECKED+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
   $("stamp").dateTime = LAST_CHECKED;
 }catch(e){ $("stamp").textContent = LAST_CHECKED; }
-$("heroCta").href = DEALS.godaddy;
+
 
 DATA.forEach(function(d){ d.three = d.first + 2*d.renew; d.markup = d.renew / d.first; d.pin = d.prov==="GoDaddy" && !!d.url; });
 
